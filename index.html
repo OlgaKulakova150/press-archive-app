@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ru" data-pages>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Press Archive</title>
+  <link rel="stylesheet" href="./reader.af330a354d8b6945.css">
+</head>
+<body>
+<section id="lust-press-reader" data-site-empty lang="ru" aria-label="Читалка Press Archive">
+  <header class="pa-header">
+    <span class="pa-brand">Lust <span> / </span> Press Archive</span>
+    <div class="pa-release" data-version="0.2.4" data-released-at="2026-12-05T03:45:21Z">
+      <button type="button" data-update>Проверить обновления</button>
+      <button type="button" data-change-snapshot hidden>Открыть другой архив</button>
+      <span data-release-label></span>
+      <time data-release-time></time>
+      <span data-update-status role="status" aria-live="polite"></span>
+      <a data-apply-update hidden></a>
+    </div>
+    <div class="pa-edition" data-edition></div>
+  </header>
+  <section class="pa-start">
+    <h1>Открыть архив прессы</h1>
+    <p>Выберите на устройстве файл «Press Archive.html». Газеты и читательские записи хранятся в этом браузере.</p>
+    <button class="pa-file-button" type="button" data-choose-snapshot>Выбрать файл архива</button>
+    <input type="file" accept=".html,.htm" data-snapshot-file hidden>
+    <p role="status" data-open-status></p>
+    <p><a href="./press-archive-0.2.4.zip" download>Скачать приложение для Windows и Android</a></p>
+  </section>
+  <p role="status" data-open-warning></p>
+  <div class="pa-workspace">
+    <nav class="pa-navigation" aria-label="Архив выпусков">
+      <button type="button" class="pa-catalog-toggle" data-catalog-toggle aria-expanded="true" aria-controls="pa-catalog">Каталог и поиск</button>
+      <div id="pa-catalog">
+        <form class="pa-search" role="search">
+          <label for="pa-archive-query">Быстрый поиск</label>
+          <select aria-label="Искать по полю" data-search-field>
+            <option value="all">Везде</option>
+            <option value="date">Дата</option>
+            <option value="title">Название</option>
+            <option value="author">Автор</option>
+            <option value="topic">Тема</option>
+            <option value="tags">Метки</option>
+            <option value="categories">Категория</option>
+            <option value="paper">Газета</option>
+            <option value="issue">Выпуск</option>
+            <option value="page">Страница</option>
+            <option value="kind">Тип материала</option>
+            <option value="id">ID</option>
+          </select>
+          <input id="pa-archive-query" type="search" placeholder="Например, Темза" autocomplete="off" spellcheck="false" aria-controls="pa-archive-views">
+        </form>
+        <div class="pa-grouping" role="group" aria-label="Группировка материалов">
+          <button type="button" data-grouping="pages" aria-pressed="true">Страницы</button>
+          <button type="button" data-grouping="categories" aria-pressed="false">Категории</button>
+          <button type="button" data-grouping="tags" aria-pressed="false">Метки</button>
+        </div>
+        <p class="pa-search-status" data-search-status role="status" aria-atomic="true"></p>
+        <div id="pa-archive-views">
+          <div data-panel="pages"></div>
+          <div class="pa-facets" data-panel="categories" aria-label="Категории материалов" hidden></div>
+          <div class="pa-facets" data-panel="tags" aria-label="Метки материалов" hidden></div>
+        </div>
+      </div>
+    </nav>
+    <div class="pa-main">
+      <p class="pa-material-status" data-material-status role="status" hidden>Выберите материал в каталоге или в результатах поиска.</p>
+      <article class="pa-translation" aria-label="Двуязычный разворот">
+        <div class="pa-reader-tools" role="group" aria-label="Работа с материалом">
+          <button type="button" data-reader-mode="read" aria-pressed="true" aria-controls="pa-live-reading">Читать</button>
+          <button type="button" data-reader-mode="notes" aria-pressed="false" aria-controls="pa-live-notebook">Комментарии и справки <span data-reference-count hidden></span></button>
+          <label class="pa-font-control">Шрифт <input type="range" min="14" max="25" value="16" data-font-size><output data-font-value>16</output></label>
+          <button type="button" data-expand-reader aria-pressed="false">Развернуть</button>
+          <button type="button" class="pa-source-jump" data-source-jump>Скан и вырезки</button>
+        </div>
+        <div class="pa-tax-summary">
+          <p><strong>Метки</strong> <span data-tax-summary="tags"></span></p>
+          <p><strong>Категории</strong> <span data-tax-summary="categories"></span></p>
+        </div>
+        <details class="pa-tag-editor">
+          <summary>Изменить метки и категории</summary>
+          <div class="pa-tax-edit">
+            <section aria-label="Редактирование меток">
+              <ul class="pa-tag-list" data-tax-list="tags" aria-label="Метки материала"></ul>
+              <form class="pa-inline-form" data-tax-form="tags">
+                <label for="pa-new-tag">Метка</label>
+                <div><input id="pa-new-tag" name="value" required maxlength="80" placeholder="Например, судоходство"><button type="submit">Добавить</button></div>
+              </form>
+              <button type="button" data-tax-reset="tags">Восстановить автометки</button>
+            </section>
+            <section aria-label="Редактирование категорий">
+              <ul class="pa-tag-list" data-tax-list="categories" aria-label="Категории материала"></ul>
+              <form class="pa-inline-form" data-tax-form="categories">
+                <label for="pa-new-category">Категория</label>
+                <div><input id="pa-new-category" name="value" required maxlength="80" list="pa-category-options" placeholder="Например, Городская жизнь"><button type="submit">Добавить</button></div>
+              </form>
+              <datalist id="pa-category-options"></datalist>
+              <button type="button" data-tax-reset="categories">Восстановить автокатегории</button>
+            </section>
+          </div>
+          <p data-tax-status role="status"></p>
+        </details>
+        <p class="pa-save-status" data-save-status role="status" hidden></p>
+        <div id="pa-live-reading" class="pa-reader-scroll" role="region" aria-label="Прокручиваемый текст статьи">
+        <div class="pa-label"><span data-field="id"></span><span>·</span> <span data-field="kind"></span></div>
+        <div class="pa-pair pa-book-head">
+          <div lang="en">
+            <p class="pa-leaf-label">English · Original</p>
+            <h2 data-field="englishTitle"></h2>
+          </div>
+          <div>
+            <p class="pa-leaf-label">Русский <span class="pa-stamp">Переведено ИИ</span></p>
+            <h2 data-field="title" aria-live="polite" aria-atomic="true"></h2>
+          </div>
+        </div>
+        <figure class="pa-book-photo" data-photo hidden>
+          <img data-photo-image alt="">
+          <figcaption class="pa-pair">
+            <span lang="en" data-caption-en></span>
+            <span data-caption-ru></span>
+          </figcaption>
+        </figure>
+        <div class="pa-pair pa-book-text">
+          <section aria-label="Английский оригинал">
+            <div class="pa-body" lang="en" data-english-body></div>
+          </section>
+          <section class="pa-translated" aria-label="Русский текст, переведено ИИ">
+            <p class="pa-note" hidden>
+              <strong data-field="status"></strong>
+              <span data-field="note"></span>
+            </p>
+            <div class="pa-body" data-reading-body></div>
+          </section>
+        </div>
+        </div>
+        <section id="pa-live-notebook" class="pa-reader-scroll pa-notebook" aria-label="Комментарии и справки" hidden>
+          <p class="pa-current-note-title" data-note-article></p>
+          <section aria-labelledby="pa-ai-heading">
+            <div class="pa-note-toolbar">
+              <h3 id="pa-ai-heading">Комментарий ИИ</h3>
+              <button type="button" data-generate-comment>Сгенерировать в Codex</button>
+            </div>
+            <h4 data-ai-title></h4>
+            <div class="pa-ai-text" data-ai-text></div>
+            <button type="button" data-use-comment>В справочную статью</button>
+            <form class="pa-inline-form" data-question-form>
+              <label for="pa-question">Вопрос по статье</label>
+              <div><input id="pa-question" name="question" required placeholder="Например, что такое work-in?"><button type="submit">Спросить Codex</button></div>
+            </form>
+            <p data-ask-status role="status"></p>
+            <label class="pa-fallback" data-prompt-label hidden>Запрос для чата
+              <textarea data-prompt-copy rows="4" readonly></textarea>
+            </label>
+          </section>
+          <section aria-labelledby="pa-refs-heading">
+            <div class="pa-note-toolbar">
+              <h3 id="pa-refs-heading">Справочные статьи</h3>
+              <button type="button" data-new-reference>Добавить свою</button>
+            </div>
+            <form class="pa-reference-form" data-reference-form hidden>
+              <label>Формат
+                <select name="format"><option value="comment">Развёрнутый комментарий</option><option value="qa">Вопрос–ответ</option></select>
+              </label>
+              <label>Заголовок <input name="title" required maxlength="180"></label>
+              <label data-reference-question hidden>Вопрос <input name="question"></label>
+              <label>Пояснение или ответ <textarea name="body" rows="6" required placeholder="Вставь ответ из чата или напиши свой текст"></textarea></label>
+              <label>Имена и названия для ссылок и подсказок <input name="aliases" placeholder="Например, Темза; Thames"></label>
+              <label>Цитата <textarea name="quote" rows="2" placeholder="По желанию"></textarea></label>
+              <label>Происхождение <select name="origin"><option>Моя справка</option><option>Ответ ИИ</option></select></label>
+              <label>Источники <textarea name="sources" rows="2" placeholder="HTTPS-ссылка на каждой строке"></textarea></label>
+              <div class="pa-note-actions"><button type="submit" class="pa-important">Сохранить</button><button type="button" data-cancel-reference>Отмена</button></div>
+            </form>
+            <p data-reference-status role="status"></p>
+            <div data-pending-requests></div>
+            <div class="pa-reference-list" data-linked-references></div>
+            <section class="pa-suggestions" data-suggestions hidden aria-label="Предложенные справки">
+              <h4>По совпадающим именам и названиям</h4>
+              <div class="pa-reference-list" data-suggested-references></div>
+            </section>
+            <form class="pa-inline-form pa-attach" data-attach-form>
+              <label for="pa-existing-reference">Прикрепить из справочника</label>
+              <div><select id="pa-existing-reference" name="reference" required></select><button type="submit">Прикрепить</button></div>
+            </form>
+            <button type="button" data-more-references hidden>Загрузить ещё справки</button>
+          </section>
+        </section>
+      </article>
+      <aside class="pa-source" aria-label="Источник и вырезка" tabindex="-1">
+        <h3>Оригинал PDF</h3>
+        <button type="button" class="pa-preview" data-open-scan aria-haspopup="dialog">
+          <span class="pa-preview-image"><img data-scan-thumb alt="Скан полосы"></span>
+          <span>Увеличить страницу</span>
+        </button>
+        <label data-scan-picker hidden>Скан <select data-scan-select></select></label>
+        <button type="button" class="pa-document-button" data-documents>Источник и журнал сверки</button>
+        <h3 class="pa-clip-heading">Вырезка материала</h3>
+        <p class="pa-location" data-field="zone"></p>
+        <div class="pa-clips" data-clips></div>
+        <div class="pa-targets" data-targets hidden></div>
+      </aside>
+    </div>
+    <div class="pa-selection-actions" data-selection-actions role="group" aria-label="Действия с выделенным текстом" hidden>
+      <button type="button" data-selection-question aria-label="Вопрос к тексту" aria-keyshortcuts="Shift+Enter" data-tooltip="Спросить, кто или что это. Двойной щелчок — свой вопрос"><span aria-hidden="true">?</span><span class="pa-touch-label">Вопрос к тексту</span></button>
+      <button type="button" data-selection-reflection aria-label="Записать своё размышление" data-tooltip="Моё размышление"><span aria-hidden="true">✎</span><span class="pa-touch-label">Размышление</span></button>
+    </div>
+    <aside id="pa-inline-reference" class="pa-inline-reference" role="dialog" aria-labelledby="pa-inline-reference-heading" hidden>
+      <header>
+        <h3 id="pa-inline-reference-heading">Комментарии и справки</h3>
+        <button type="button" data-close-inline-reference aria-label="Закрыть комментарии и справки">×</button>
+      </header>
+      <div class="pa-inline-reference-body" data-inline-reference-body></div>
+    </aside>
+  </div>
+  <footer class="pa-footer">
+    <span data-archive-total></span>
+    <span data-transfer-status role="status" hidden></span>
+    <button type="button" data-export hidden>Экспорт записей</button>
+    <button type="button" data-import hidden>Импорт записей</button>
+    <input type="file" data-import-file accept=".json,application/json" hidden>
+    <button type="button" data-registry>Реестр TSV</button>
+  </footer>
+  <dialog class="pa-viewer" aria-label="Увеличенный скан">
+    <div class="pa-viewer-bar">
+      <strong data-viewer-title>Первая полоса</strong>
+      <div class="pa-viewer-actions">
+        <button type="button" data-viewer-scale aria-pressed="false">Крупнее</button>
+        <a data-viewer-pdf target="_blank" rel="noopener" hidden>Открыть PDF</a>
+        <a data-viewer-download hidden>Скачать оригинал</a>
+        <button type="button" data-viewer-close>Закрыть</button>
+      </div>
+    </div>
+    <div class="pa-viewer-image" data-viewer-image></div>
+  </dialog>
+  <p data-start-error role="alert" hidden></p>
+</section>
+  
+  <script src="./release.203d3c763932f352.js"></script>
+<script src="./site.9d0c70e78ed093aa.js"></script>
+<script src="./reader.5de7e6fcf872f6b2.js"></script>
+</body>
+</html>
