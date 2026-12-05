@@ -6,15 +6,15 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' https://www.googleapis.com; base-uri 'none'; form-action 'none'">
   <title>Press Archive</title>
   <link rel="icon" type="image/x-icon" href="./favicon.ico">
-  <link rel="stylesheet" href="./reader.fd5e837a1f82c627.css">
+  <link rel="stylesheet" href="./reader.ba474bd29fc1272d.css">
 </head>
 <body>
 <section id="lust-press-reader" data-site-empty lang="ru" aria-label="Читалка Press Archive">
   <header class="pa-header">
     <span class="pa-brand">Lust <span> / </span> Press Archive</span>
-    <div class="pa-release" data-version="0.2.7" data-released-at="2026-12-05T04:57:32Z">
+    <div class="pa-release" data-version="0.2.8" data-released-at="2026-12-05T05:11:28Z">
       <button type="button" data-update>Проверить обновления</button>
-      <button type="button" data-change-snapshot hidden>Открыть другой архив</button><a href="./press-archive-0.2.7.apk" download>Установить на Android (APK)</a>
+      <button type="button" data-change-snapshot hidden>Открыть другой архив</button><a href="./press-archive-0.2.8.apk" download>Установить на Android (APK)</a>
       <span data-release-label></span>
       <time data-release-time></time>
       <span data-update-status role="status" aria-live="polite"></span>
@@ -34,7 +34,7 @@
     <button class="pa-file-button" type="button" data-choose-snapshot>Выбрать файл архива</button>
     <input type="file" accept=".html,.htm" data-snapshot-file hidden>
     <p role="status" data-open-status></p>
-    <p><a href="./press-archive-0.2.7.zip" download>Скачать ZIP для Windows и Termux</a></p>
+    <p><a href="./press-archive-0.2.8.zip" download>Скачать ZIP для Windows и Termux</a></p>
   </section>
   <p role="status" data-open-warning></p>
   <div class="pa-workspace">
@@ -58,6 +58,17 @@
             <option value="id">ID</option>
           </select>
           <input id="pa-archive-query" type="search" placeholder="Например, Темза" autocomplete="off" spellcheck="false" aria-controls="pa-archive-views">
+          <div class="pa-catalog-filters">
+          <label for="pa-category-filter">Категория</label>
+          <select id="pa-category-filter" aria-controls="pa-archive-views"><option value="">Все категории</option></select>
+          <label for="pa-mark-filter">Мои отметки</label>
+          <select id="pa-mark-filter" aria-controls="pa-archive-views">
+            <option value="">Все материалы</option>
+            <option value="favorite">Избранное</option>
+            <option value="read">Прочитанные</option>
+            <option value="unread">Непрочитанные</option>
+          </select>
+          </div>
         </form>
         <div class="pa-grouping" role="group" aria-label="Группировка материалов">
           <button type="button" data-grouping="pages" aria-pressed="true">Страницы</button>
@@ -78,6 +89,8 @@
         <div class="pa-reader-tools" role="group" aria-label="Работа с материалом">
           <button type="button" data-reader-mode="read" aria-pressed="true" aria-controls="pa-live-reading">Читать</button>
           <button type="button" data-reader-mode="notes" aria-pressed="false" aria-controls="pa-live-notebook">Комментарии и справки <span data-reference-count hidden></span></button>
+          <button type="button" data-mark="favorite" aria-label="Избранное" aria-pressed="false">☆ В избранное</button>
+          <button type="button" data-mark="read" aria-label="Прочитано" aria-pressed="false">Отметить прочитанным</button>
           <label class="pa-font-control">Шрифт <input type="range" min="14" max="25" value="16" data-font-size><output data-font-value>16</output></label>
           <button type="button" data-expand-reader aria-pressed="false">Развернуть</button>
           <button type="button" class="pa-source-jump" data-source-jump>Скан и вырезки</button>
@@ -243,10 +256,10 @@
   <p data-start-error role="alert" hidden></p>
 </section>
   
-  <script src="./release.5e24efd68c314a3e.js"></script>
-<script src="./site.c6d619ad2d4c68f4.js"></script>
-<script src="./drive-notes.a00660f8939955cd.js"></script>
-<script src="./drive.dc84405bbdef0fe6.js"></script>
-<script src="./reader.183fbca00fd7115b.js"></script>
+  <script src="./release.dc2dc25da2418418.js"></script>
+<script src="./site.826b09e08fd469c0.js"></script>
+<script src="./drive-notes.51ae17ea05df1ca0.js"></script>
+<script src="./drive.3511979ce9bc28db.js"></script>
+<script src="./reader.006a1c7ed6002d18.js"></script>
 </body>
 </html>
