@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' https://www.googleapis.com; base-uri 'none'; form-action 'none'">
   <title>Press Archive</title>
   <link rel="icon" type="image/x-icon" href="./favicon.ico">
-  <link rel="stylesheet" href="./reader.af330a354d8b6945.css">
+  <link rel="stylesheet" href="./reader.fd5e837a1f82c627.css">
 </head>
 <body>
 <section id="lust-press-reader" data-site-empty lang="ru" aria-label="Читалка Press Archive">
   <header class="pa-header">
     <span class="pa-brand">Lust <span> / </span> Press Archive</span>
-    <div class="pa-release" data-version="0.2.5" data-released-at="2026-12-05T04:04:28Z">
+    <div class="pa-release" data-version="0.2.6" data-released-at="2026-12-05T04:38:33Z">
       <button type="button" data-update>Проверить обновления</button>
       <button type="button" data-change-snapshot hidden>Открыть другой архив</button>
       <span data-release-label></span>
@@ -22,13 +22,19 @@
     </div>
     <div class="pa-edition" data-edition></div>
   </header>
-  <section class="pa-start">
+  <section class="pa-drive" data-drive data-client-id="201539384134-kmfnknbk84ls6uu0kjd696r8dqr9tlv7.apps.googleusercontent.com" aria-label="Синхронизация материалов">
+  <button type="button" data-drive-connect>Подключить Google Drive</button>
+  <button type="button" data-sync-now>Синхронизировать сейчас</button>
+  <time></time><span data-drive-status role="status" aria-live="polite"></span>
+  <button type="button" data-drive-reload hidden>Открыть обновлённый каталог</button>
+  <form data-drive-setup hidden><label>Google OAuth Client ID для Press Archive <input required autocomplete="off"></label>
+  <button type="submit">Продолжить вход</button></form></section><section class="pa-start">
     <h1>Открыть архив прессы</h1>
-    <p>Выберите на устройстве файл «Press Archive.html». Газеты и читательские записи хранятся в этом браузере.</p>
+    <p>Подключите Google Drive, чтобы открыть газеты и свои записи на всех устройствах. Для чтения с устройства выберите файл «Press Archive.html».</p>
     <button class="pa-file-button" type="button" data-choose-snapshot>Выбрать файл архива</button>
     <input type="file" accept=".html,.htm" data-snapshot-file hidden>
     <p role="status" data-open-status></p>
-    <p><a href="./press-archive-0.2.5.zip" download>Скачать приложение для Windows и Android</a></p>
+    <p><a href="./press-archive-0.2.6.zip" download>Скачать приложение для Windows и Android</a></p>
   </section>
   <p role="status" data-open-warning></p>
   <div class="pa-workspace">
@@ -238,7 +244,9 @@
 </section>
   
   <script src="./release.203d3c763932f352.js"></script>
-<script src="./site.9d0c70e78ed093aa.js"></script>
-<script src="./reader.5de7e6fcf872f6b2.js"></script>
+<script src="./site.c6d619ad2d4c68f4.js"></script>
+<script src="./drive-notes.a00660f8939955cd.js"></script>
+<script src="./drive.e885e2695bf40f43.js"></script>
+<script src="./reader.0b4f9d72c8e2b126.js"></script>
 </body>
 </html>
