@@ -6,15 +6,15 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' https://www.googleapis.com; base-uri 'none'; form-action 'none'">
   <title>Press Archive</title>
   <link rel="icon" type="image/x-icon" href="./favicon.ico">
-  <link rel="stylesheet" href="./reader.ba474bd29fc1272d.css">
+  <link rel="stylesheet" href="./reader.6695642456e402a1.css">
 </head>
 <body>
 <section id="lust-press-reader" data-site-empty lang="ru" aria-label="Читалка Press Archive">
   <header class="pa-header">
     <span class="pa-brand">Lust <span> / </span> Press Archive</span>
-    <div class="pa-release" data-version="0.2.8" data-released-at="2026-12-05T05:11:28Z">
+    <div class="pa-release" data-version="0.2.9" data-released-at="2026-12-05T11:27:07Z">
       <button type="button" data-update>Проверить обновления</button>
-      <button type="button" data-change-snapshot hidden>Открыть другой архив</button><a href="./press-archive-0.2.8.apk" download>Установить на Android (APK)</a>
+      <button type="button" data-change-snapshot hidden>Открыть другой архив</button><a href="./press-archive-0.2.9.apk" download>Установить на Android (APK)</a>
       <span data-release-label></span>
       <time data-release-time></time>
       <span data-update-status role="status" aria-live="polite"></span>
@@ -34,7 +34,7 @@
     <button class="pa-file-button" type="button" data-choose-snapshot>Выбрать файл архива</button>
     <input type="file" accept=".html,.htm" data-snapshot-file hidden>
     <p role="status" data-open-status></p>
-    <p><a href="./press-archive-0.2.8.zip" download>Скачать ZIP для Windows и Termux</a></p>
+    <p><a href="./press-archive-0.2.9.zip" download>Скачать ZIP для Windows и Termux</a></p>
   </section>
   <p role="status" data-open-warning></p>
   <div class="pa-workspace">
@@ -86,6 +86,11 @@
     <div class="pa-main">
       <p class="pa-material-status" data-material-status role="status" hidden>Выберите материал в каталоге или в результатах поиска.</p>
       <article class="pa-translation" aria-label="Двуязычный разворот">
+        <nav class="pa-article-nav" aria-label="Переход между статьями">
+          <button type="button" data-article-step="previous" aria-label="Предыдущая статья" disabled>← Назад</button>
+          <button type="button" data-article-step="next" aria-label="Следующая статья" disabled>Вперёд →</button>
+        </nav>
+        <p data-article-nav-error role="status" hidden></p>
         <div class="pa-reader-tools" role="group" aria-label="Работа с материалом">
           <button type="button" data-reader-mode="read" aria-pressed="true" aria-controls="pa-live-reading">Читать</button>
           <button type="button" data-reader-mode="notes" aria-pressed="false" aria-controls="pa-live-notebook">Комментарии и справки <span data-reference-count hidden></span></button>
@@ -260,6 +265,6 @@
 <script src="./site.826b09e08fd469c0.js"></script>
 <script src="./drive-notes.51ae17ea05df1ca0.js"></script>
 <script src="./drive.3511979ce9bc28db.js"></script>
-<script src="./reader.006a1c7ed6002d18.js"></script>
+<script src="./reader.1c1bb1addcc41aef.js"></script>
 </body>
 </html>
